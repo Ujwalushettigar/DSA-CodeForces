@@ -1,0 +1,916 @@
+{
+  "1030A": {
+    "name": "In Search of an Easy Problem",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "110A": {
+    "name": "Nearly Lucky Number",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "112A": {
+    "name": "Petya and Strings",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "1138A": {
+    "name": "Sushi for Two",
+    "rating": 900,
+    "tags": [
+      "binary search",
+      "greedy",
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
+  "116A": {
+    "name": "Tram",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Prefix-Sum"
+  },
+  "118A": {
+    "name": "String Task",
+    "rating": 1000,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "122A": {
+    "name": "Lucky Division",
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "number theory"
+    ],
+    "topic": "Brute-Force"
+  },
+  "131A": {
+    "name": "cAPS lOCK",
+    "rating": 1000,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "1328A": {
+    "name": "Divisibility Problem",
+    "rating": 800,
+    "tags": [
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "1335A": {
+    "name": "Candies and Two Sisters",
+    "rating": 800,
+    "tags": [
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "133A": {
+    "name": "HQ9+",
+    "rating": 900,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Hashing-and-Maps"
+  },
+  "1352A": {
+    "name": "Sum of Round Numbers",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "topic": "Constructive-Algorithms"
+  },
+  "136A": {
+    "name": "Presents",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
+  "1374C": {
+    "name": "Move Brackets",
+    "rating": 1000,
+    "tags": [
+      "greedy",
+      "strings"
+    ],
+    "topic": "Stack-and-Queue"
+  },
+  "141A": {
+    "name": "Amusing Joke",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "sortings",
+      "strings"
+    ],
+    "topic": "Hashing-and-Maps"
+  },
+  "144A": {
+    "name": "Arrival of the General",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
+  "148A": {
+    "name": "Insomnia cure",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "implementation",
+      "math"
+    ],
+    "topic": "Brute-Force"
+  },
+  "151A": {
+    "name": "Soft Drinking",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "158A": {
+    "name": "Next Round",
+    "rating": 800,
+    "tags": [
+      "*special",
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
+  "158B": {
+    "name": "Taxi",
+    "rating": 1100,
+    "tags": [
+      "*special",
+      "greedy",
+      "implementation"
+    ],
+    "topic": "Greedy"
+  },
+  "160A": {
+    "name": "Twins",
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "sortings"
+    ],
+    "topic": "Greedy"
+  },
+  "160B": {
+    "name": "Unlucky Ticket",
+    "rating": 1100,
+    "tags": [
+      "greedy",
+      "sortings"
+    ],
+    "topic": "Sorting"
+  },
+  "1742A": {
+    "name": "Sum",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "1742B": {
+    "name": "Increasing",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "topic": "Sorting"
+  },
+  "1791A": {
+    "name": "Codeforces Checking",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "1829A": {
+    "name": "Love Story",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "1850A": {
+    "name": "To My Critics",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "sortings"
+    ],
+    "topic": "Sorting"
+  },
+  "1873A": {
+    "name": "Short Sort",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation"
+    ],
+    "topic": "Strings"
+  },
+  "1899A": {
+    "name": "Game with Integers",
+    "rating": 800,
+    "tags": [
+      "games",
+      "math",
+      "number theory"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "189A": {
+    "name": "Cut Ribbon",
+    "rating": 1300,
+    "tags": [
+      "brute force",
+      "dp"
+    ],
+    "topic": "Dynamic-Programming"
+  },
+  "1907A": {
+    "name": "Rook",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "1915A": {
+    "name": "Odd One Out",
+    "rating": 800,
+    "tags": [
+      "bitmasks",
+      "implementation"
+    ],
+    "topic": "Bit-Manipulation"
+  },
+  "1926A": {
+    "name": "Vlad and the Best of Five",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Strings"
+  },
+  "1999A": {
+    "name": "A+B Again?",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "1A": {
+    "name": "Theatre Square",
+    "rating": 1000,
+    "tags": [
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "200B": {
+    "name": "Drinks",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "208A": {
+    "name": "Dubstep",
+    "rating": 900,
+    "tags": [
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "228A": {
+    "name": "Is your horseshoe on the other hoof?",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Sets"
+  },
+  "2295A": {
+    "name": "Keys and Lockers",
+    "rating": null,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "topic": "Arrays"
+  },
+  "2295B": {
+    "name": "Banana Boxes",
+    "rating": null,
+    "tags": [
+      "implementation",
+      "math",
+      "sortings"
+    ],
+    "topic": "Hashing-and-Maps"
+  },
+  "2295C": {
+    "name": "Tedious Problem",
+    "rating": null,
+    "tags": [
+      "dp",
+      "greedy"
+    ],
+    "topic": "Greedy"
+  },
+  "2295D": {
+    "name": "Big Jumps",
+    "rating": null,
+    "tags": [
+      "bitmasks",
+      "constructive algorithms"
+    ],
+    "topic": "Strings"
+  },
+  "2295E": {
+    "name": "Division Path",
+    "rating": null,
+    "tags": [
+      "dp",
+      "graphs"
+    ],
+    "topic": "Dynamic-Programming"
+  },
+  "2296A": {
+    "name": "Arcade Lights",
+    "rating": null,
+    "tags": [
+      "bitmasks",
+      "greedy",
+      "two pointers"
+    ],
+    "topic": "Bit-Manipulation"
+  },
+  "230B": {
+    "name": "T-primes",
+    "rating": 1300,
+    "tags": [
+      "binary search",
+      "implementation",
+      "math",
+      "number theory"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "231A": {
+    "name": "Team",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "greedy"
+    ],
+    "topic": "Implementation"
+  },
+  "236A": {
+    "name": "Boy or Girl",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation",
+      "strings"
+    ],
+    "topic": "Sets"
+  },
+  "25A": {
+    "name": "IQ test",
+    "rating": 1300,
+    "tags": [
+      "brute force"
+    ],
+    "topic": "Arrays"
+  },
+  "263A": {
+    "name": "Beautiful Matrix",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
+  "266A": {
+    "name": "Stones on the Table",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Strings"
+  },
+  "266B": {
+    "name": "Queue at the School",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "graph matchings",
+      "implementation",
+      "shortest paths"
+    ],
+    "topic": "Implementation"
+  },
+  "268A": {
+    "name": "Games",
+    "rating": 800,
+    "tags": [
+      "brute force"
+    ],
+    "topic": "Brute-Force"
+  },
+  "26B": {
+    "name": "Regular Bracket Sequence",
+    "rating": 1400,
+    "tags": [
+      "greedy"
+    ],
+    "topic": "Stack-and-Queue"
+  },
+  "271A": {
+    "name": "Beautiful Year",
+    "rating": 800,
+    "tags": [
+      "brute force"
+    ],
+    "topic": "Brute-Force"
+  },
+  "279B": {
+    "name": "Books",
+    "rating": 1400,
+    "tags": [
+      "binary search",
+      "brute force",
+      "implementation",
+      "two pointers"
+    ],
+    "topic": "Sliding-Window"
+  },
+  "281A": {
+    "name": "Word Capitalization",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "282A": {
+    "name": "Bit++",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "318A": {
+    "name": "Even Odds",
+    "rating": 900,
+    "tags": [
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "339A": {
+    "name": "Helpful Maths",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "sortings",
+      "strings"
+    ],
+    "topic": "Sorting"
+  },
+  "343B": {
+    "name": "Alternating Current",
+    "rating": 1600,
+    "tags": [
+      "data structures",
+      "greedy",
+      "implementation"
+    ],
+    "topic": "Stack-and-Queue"
+  },
+  "344A": {
+    "name": "Magnets",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "344B": {
+    "name": "Simple Molecules",
+    "rating": 1200,
+    "tags": [
+      "brute force",
+      "graphs",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "363B": {
+    "name": "Fence",
+    "rating": 1100,
+    "tags": [
+      "brute force",
+      "dp"
+    ],
+    "topic": "Sliding-Window"
+  },
+  "405A": {
+    "name": "Gravity Flip",
+    "rating": 900,
+    "tags": [
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "topic": "Sorting"
+  },
+  "41A": {
+    "name": "Translation",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "432A": {
+    "name": "Choosing Teams",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "sortings"
+    ],
+    "topic": "Implementation"
+  },
+  "443A": {
+    "name": "Anton and Letters",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "implementation"
+    ],
+    "topic": "Sets"
+  },
+  "451A": {
+    "name": "Game With Sticks",
+    "rating": 900,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "455A": {
+    "name": "Boredom",
+    "rating": 1500,
+    "tags": [
+      "dp"
+    ],
+    "topic": "Dynamic-Programming"
+  },
+  "467A": {
+    "name": "George and Accommodation",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "469A": {
+    "name": "I Wanna Be the Guy",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation"
+    ],
+    "topic": "Sets"
+  },
+  "474B": {
+    "name": "Worms",
+    "rating": 1200,
+    "tags": [
+      "binary search",
+      "implementation"
+    ],
+    "topic": "Hashing-and-Maps"
+  },
+  "479A": {
+    "name": "Expression",
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "math"
+    ],
+    "topic": "Brute-Force"
+  },
+  "486A": {
+    "name": "Calculating Function",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "4A": {
+    "name": "Watermelon",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "4C": {
+    "name": "Registration System",
+    "rating": 1300,
+    "tags": [
+      "data structures",
+      "hashing",
+      "implementation"
+    ],
+    "topic": "Hashing-and-Maps"
+  },
+  "50A": {
+    "name": "Domino piling",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "510A": {
+    "name": "Fox And Snake",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Constructive-Algorithms"
+  },
+  "520A": {
+    "name": "Pangram",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Sets"
+  },
+  "546A": {
+    "name": "Soldier and Bananas",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "580A": {
+    "name": "Kefa and First Steps",
+    "rating": 900,
+    "tags": [
+      "brute force",
+      "dp",
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
+  "58A": {
+    "name": "Chat room",
+    "rating": 1000,
+    "tags": [
+      "greedy",
+      "strings"
+    ],
+    "topic": "Two-Pointers"
+  },
+  "59A": {
+    "name": "Word",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "5C": {
+    "name": "Longest Regular Bracket Sequence",
+    "rating": 1900,
+    "tags": [
+      "constructive algorithms",
+      "data structures",
+      "dp",
+      "greedy",
+      "sortings",
+      "strings"
+    ],
+    "topic": "Stack-and-Queue"
+  },
+  "617A": {
+    "name": "Elephant",
+    "rating": 800,
+    "tags": [
+      "math"
+    ],
+    "topic": "Greedy"
+  },
+  "61A": {
+    "name": "Ultra-Fast Mathematician",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Bit-Manipulation"
+  },
+  "677A": {
+    "name": "Vanya and Fence",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "698A": {
+    "name": "Vacations",
+    "rating": 1400,
+    "tags": [
+      "dp"
+    ],
+    "topic": "Dynamic-Programming"
+  },
+  "69A": {
+    "name": "Young Physicist",
+    "rating": 1000,
+    "tags": [
+      "implementation",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "702A": {
+    "name": "Maximum Increase",
+    "rating": 800,
+    "tags": [
+      "dp",
+      "greedy",
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
+  "703A": {
+    "name": "Mishka and Game",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "705A": {
+    "name": "Hulk",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Strings"
+  },
+  "706B": {
+    "name": "Interesting drink",
+    "rating": 1100,
+    "tags": [
+      "binary search",
+      "dp",
+      "implementation"
+    ],
+    "topic": "Binary-Search"
+  },
+  "71A": {
+    "name": "Way Too Long Words",
+    "rating": 800,
+    "tags": [
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "734A": {
+    "name": "Anton and Danik",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "750A": {
+    "name": "New Year and Hurry",
+    "rating": 800,
+    "tags": [
+      "binary search",
+      "brute force",
+      "implementation",
+      "math"
+    ],
+    "topic": "Implementation"
+  },
+  "785A": {
+    "name": "Anton and Polyhedrons",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Implementation"
+  },
+  "791A": {
+    "name": "Bear and Big Brother",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "96A": {
+    "name": "Football",
+    "rating": 900,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "977A": {
+    "name": "Wrong Subtraction",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "977B": {
+    "name": "Two-gram",
+    "rating": 900,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Hashing-and-Maps"
+  },
+  "996A": {
+    "name": "Hit the Lottery",
+    "rating": 800,
+    "tags": [
+      "dp",
+      "greedy"
+    ],
+    "topic": "Greedy"
+  }
+}
