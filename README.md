@@ -2,27 +2,27 @@
 
 C++ practice by [UjwalShettigar](https://codeforces.com/profile/UjwalShettigar) on Codeforces. Each source is a standalone program.
 
-**102 unique problems** across **17 topics**. Counts describe stored code. Judge verdicts are unverified.
+**110 unique problems** across **17 topics**. Counts describe stored code. Judge verdicts are unverified.
 
 ## Topic summary
 
 | Topic | Problems |
 | --- | ---: |
-| [Arrays](#arrays) | 9 |
+| [Arrays](#arrays) | 10 |
 | [Binary Search](#binary-search) | 1 |
 | [Bit Manipulation](#bit-manipulation) | 3 |
-| [Brute Force](#brute-force) | 5 |
+| [Brute Force](#brute-force) | 6 |
 | [Constructive Algorithms](#constructive-algorithms) | 2 |
 | [Dynamic Programming](#dynamic-programming) | 4 |
 | [Greedy](#greedy) | 5 |
 | [Hashing and Maps](#hashing-and-maps) | 6 |
 | [Implementation](#implementation) | 15 |
-| [Math and Number Theory](#math-and-number-theory) | 17 |
+| [Math and Number Theory](#math-and-number-theory) | 19 |
 | [Prefix Sum](#prefix-sum) | 1 |
 | [Sets](#sets) | 5 |
 | [Sliding Window](#sliding-window) | 2 |
-| [Sorting](#sorting) | 5 |
-| [Stack and Queue](#stack-and-queue) | 4 |
+| [Sorting](#sorting) | 6 |
+| [Stack and Queue](#stack-and-queue) | 7 |
 | [Strings](#strings) | 17 |
 | [Two Pointers](#two-pointers) | 1 |
 
@@ -42,6 +42,7 @@ Use **Ctrl+F** to find an ID, title or tag. IDs open Codeforces. Topics describe
 | [580A](https://codeforces.com/problemset/problem/580/A) | Kefa and First Steps | 900 | brute force, dp, implementation | [C++](Arrays/580A-Kefa-And-First-Steps.cpp) |
 | [702A](https://codeforces.com/problemset/problem/702/A) | Maximum Increase | 800 | dp, greedy, implementation | [C++](Arrays/702A-Maximum-Increase.cpp) |
 | [1138A](https://codeforces.com/problemset/problem/1138/A) | Sushi for Two | 900 | binary search, greedy, implementation | [C++](Arrays/1138A-Sushi-For-Two.cpp) |
+| [1840C](https://codeforces.com/problemset/problem/1840/C) | Ski Resort | 1000 | combinatorics, math, two pointers | [C++](Arrays/1840C-Ski-Resort.cpp) |
 | [2295A](https://codeforces.com/problemset/problem/2295/A) | Keys and Lockers | — | implementation, math | [C++](Arrays/2295A-Keys-And-Lockers.cpp) |
 
 ### Binary Search
@@ -67,6 +68,7 @@ Use **Ctrl+F** to find an ID, title or tag. IDs open Codeforces. Topics describe
 | [268A](https://codeforces.com/problemset/problem/268/A) | Games | 800 | brute force | [C++](Brute-Force/268A-Games.cpp) |
 | [271A](https://codeforces.com/problemset/problem/271/A) | Beautiful Year | 800 | brute force | [C++](Brute-Force/271A-Beautiful-Year.cpp) |
 | [479A](https://codeforces.com/problemset/problem/479/A) | Expression | 1000 | brute force, math | [C++](Brute-Force/479A-Expression.cpp) |
+| [1506C](https://codeforces.com/problemset/problem/1506/C) | Double-ended Strings | 1000 | brute force, implementation, strings | [C++](Brute-Force/1506C-Double-Ended-Strings.cpp) |
 
 ### Constructive Algorithms
 
@@ -144,8 +146,10 @@ Use **Ctrl+F** to find an ID, title or tag. IDs open Codeforces. Topics describe
 | [546A](https://codeforces.com/problemset/problem/546/A) | Soldier and Bananas | 800 | brute force, implementation, math | [C++](Math-and-Number-Theory/546A-Soldier-And-Bananas.cpp) |
 | [1328A](https://codeforces.com/problemset/problem/1328/A) | Divisibility Problem | 800 | math | [C++](Math-and-Number-Theory/1328A-Divisibility-Problem.cpp) |
 | [1335A](https://codeforces.com/problemset/problem/1335/A) | Candies and Two Sisters | 800 | math | [C++](Math-and-Number-Theory/1335A-Candies-And-Two-Sisters.cpp) |
+| [1352C](https://codeforces.com/problemset/problem/1352/C) | K-th Not Divisible by n | 1200 | binary search, math | [C++](Math-and-Number-Theory/1352C-K-Th-Not-Divisible-By-N.cpp) |
 | [1899A](https://codeforces.com/problemset/problem/1899/A) | Game with Integers | 800 | games, math, number theory | [C++](Math-and-Number-Theory/1899A-Game-With-Integers.cpp) |
-| [1999A](https://codeforces.com/problemset/problem/1999/A) | A+B Again? | 800 | implementation, math | [C++](Math-and-Number-Theory/1999A-A-Plus-B-Again.cpp) |
+| [1999A](https://codeforces.com/problemset/problem/1999/A) | A+B Again? | 800 | implementation, math | [C++](Math-and-Number-Theory/1999A-A-Plus-B-Again-v2.cpp) · [C++1](Math-and-Number-Theory/1999A-A-Plus-B-Again.cpp) |
+| [2009A](https://codeforces.com/problemset/problem/2009/A) | Minimize! | 800 | brute force, math | [C++](Math-and-Number-Theory/2009A-Minimize.cpp) |
 
 ### Prefix Sum
 
@@ -177,6 +181,7 @@ Use **Ctrl+F** to find an ID, title or tag. IDs open Codeforces. Topics describe
 | [160B](https://codeforces.com/problemset/problem/160/B) | Unlucky Ticket | 1100 | greedy, sortings | [C++](Sorting/160B-Unlucky-Ticket.cpp) |
 | [339A](https://codeforces.com/problemset/problem/339/A) | Helpful Maths | 800 | greedy, implementation, sortings, strings | [C++](Sorting/339A-Helpful-Maths.cpp) |
 | [405A](https://codeforces.com/problemset/problem/405/A) | Gravity Flip | 900 | greedy, implementation, sortings | [C++](Sorting/405A-Gravity-Flip.cpp) |
+| [456A](https://codeforces.com/problemset/problem/456/A) | Laptops | 1100 | sortings | [C++](Sorting/456A-Laptops.cpp) |
 | [1742B](https://codeforces.com/problemset/problem/1742/B) | Increasing | 800 | greedy, implementation, sortings | [C++](Sorting/1742B-Increasing.cpp) |
 | [1850A](https://codeforces.com/problemset/problem/1850/A) | To My Critics | 800 | implementation, sortings | [C++](Sorting/1850A-To-My-Critics.cpp) |
 
@@ -186,8 +191,11 @@ Use **Ctrl+F** to find an ID, title or tag. IDs open Codeforces. Topics describe
 | --- | --- | ---: | --- | --- |
 | [5C](https://codeforces.com/problemset/problem/5/C) | Longest Regular Bracket Sequence | 1900 | constructive algorithms, data structures, dp, greedy, sortings, strings | [C++](Stack-and-Queue/5C-Longest-Regular-Bracket-Sequence.cpp) |
 | [26B](https://codeforces.com/problemset/problem/26/B) | Regular Bracket Sequence | 1400 | greedy | [C++](Stack-and-Queue/26B-Regular-Bracket-Sequence.cpp) |
+| [81A](https://codeforces.com/problemset/problem/81/A) | Plug-in | 1400 | implementation | [C++](Stack-and-Queue/81A-Plug-In.cpp) |
 | [343B](https://codeforces.com/problemset/problem/343/B) | Alternating Current | 1600 | data structures, greedy, implementation | [C++](Stack-and-Queue/343B-Alternating-Current.cpp) |
 | [1374C](https://codeforces.com/problemset/problem/1374/C) | Move Brackets | 1000 | greedy, strings | [C++](Stack-and-Queue/1374C-Move-Brackets.cpp) |
+| [1428C](https://codeforces.com/problemset/problem/1428/C) | ABBB | 1100 | brute force, data structures, greedy, strings | [C++](Stack-and-Queue/1428C-ABBB.cpp) |
+| [1494A](https://codeforces.com/problemset/problem/1494/A) | ABC String | 900 | bitmasks, brute force, implementation | [C++](Stack-and-Queue/1494A-ABC-String.cpp) |
 
 ### Strings
 

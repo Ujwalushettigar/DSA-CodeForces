@@ -102,6 +102,15 @@
     ],
     "topic": "Constructive-Algorithms"
   },
+  "1352C": {
+    "name": "K-th Not Divisible by n",
+    "rating": 1200,
+    "tags": [
+      "binary search",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
   "136A": {
     "name": "Presents",
     "rating": 800,
@@ -129,6 +138,17 @@
     ],
     "topic": "Hashing-and-Maps"
   },
+  "1428C": {
+    "name": "ABBB",
+    "rating": 1100,
+    "tags": [
+      "brute force",
+      "data structures",
+      "greedy",
+      "strings"
+    ],
+    "topic": "Stack-and-Queue"
+  },
   "144A": {
     "name": "Arrival of the General",
     "rating": 800,
@@ -144,6 +164,26 @@
       "constructive algorithms",
       "implementation",
       "math"
+    ],
+    "topic": "Brute-Force"
+  },
+  "1494A": {
+    "name": "ABC String",
+    "rating": 900,
+    "tags": [
+      "bitmasks",
+      "brute force",
+      "implementation"
+    ],
+    "topic": "Stack-and-Queue"
+  },
+  "1506C": {
+    "name": "Double-ended Strings",
+    "rating": 1000,
+    "tags": [
+      "brute force",
+      "implementation",
+      "strings"
     ],
     "topic": "Brute-Force"
   },
@@ -229,6 +269,16 @@
     ],
     "topic": "Strings"
   },
+  "1840C": {
+    "name": "Ski Resort",
+    "rating": 1000,
+    "tags": [
+      "combinatorics",
+      "math",
+      "two pointers"
+    ],
+    "topic": "Arrays"
+  },
   "1850A": {
     "name": "To My Critics",
     "rating": 800,
@@ -304,6 +354,15 @@
     "name": "Theatre Square",
     "rating": 1000,
     "tags": [
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "2009A": {
+    "name": "Minimize!",
+    "rating": 800,
+    "tags": [
+      "brute force",
       "math"
     ],
     "topic": "Math-and-Number-Theory"
@@ -616,6 +675,14 @@
     ],
     "topic": "Dynamic-Programming"
   },
+  "456A": {
+    "name": "Laptops",
+    "rating": 1100,
+    "tags": [
+      "sortings"
+    ],
+    "topic": "Sorting"
+  },
   "467A": {
     "name": "George and Accommodation",
     "rating": 800,
@@ -877,6 +944,14 @@
       "implementation"
     ],
     "topic": "Implementation"
+  },
+  "81A": {
+    "name": "Plug-in",
+    "rating": 1400,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Stack-and-Queue"
   },
   "96A": {
     "name": "Football",
