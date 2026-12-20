@@ -10,7 +10,7 @@ int main()
         int n;
         cin>>n;
         int i=3;
-        while(n%i==0)
+        while(n%i!=0)
         {
             i=i*2+1;
         }
