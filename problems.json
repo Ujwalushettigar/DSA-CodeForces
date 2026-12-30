@@ -7,6 +7,16 @@
     ],
     "topic": "Implementation"
   },
+  "1033A": {
+    "name": "King Escape",
+    "rating": 1000,
+    "tags": [
+      "dfs and similar",
+      "graphs",
+      "implementation"
+    ],
+    "topic": "Graphs"
+  },
   "110A": {
     "name": "Nearly Lucky Number",
     "rating": 800,
@@ -34,6 +44,25 @@
     ],
     "topic": "Arrays"
   },
+  "1144A": {
+    "name": "Diverse Strings",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Sorting"
+  },
+  "115A": {
+    "name": "Party",
+    "rating": 900,
+    "tags": [
+      "dfs and similar",
+      "graphs",
+      "trees"
+    ],
+    "topic": "Trees"
+  },
   "116A": {
     "name": "Tram",
     "rating": 800,
@@ -41,6 +70,16 @@
       "implementation"
     ],
     "topic": "Prefix-Sum"
+  },
+  "1176A": {
+    "name": "Divide it!",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "greedy",
+      "implementation"
+    ],
+    "topic": "Math-and-Number-Theory"
   },
   "118A": {
     "name": "String Task",
@@ -93,6 +132,15 @@
     ],
     "topic": "Hashing-and-Maps"
   },
+  "1343A": {
+    "name": "Candies",
+    "rating": 900,
+    "tags": [
+      "brute force",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
   "1352A": {
     "name": "Sum of Round Numbers",
     "rating": 800,
@@ -111,6 +159,26 @@
     ],
     "topic": "Math-and-Number-Theory"
   },
+  "1367A": {
+    "name": "Short Substrings",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "1368A": {
+    "name": "C+=",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "greedy",
+      "implementation",
+      "math"
+    ],
+    "topic": "Greedy"
+  },
   "136A": {
     "name": "Presents",
     "rating": 800,
@@ -118,6 +186,22 @@
       "implementation"
     ],
     "topic": "Arrays"
+  },
+  "1374A": {
+    "name": "Required Remainder",
+    "rating": 800,
+    "tags": [
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "1374B": {
+    "name": "Multiply by 2, divide by 6",
+    "rating": 900,
+    "tags": [
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
   },
   "1374C": {
     "name": "Move Brackets",
@@ -127,6 +211,24 @@
       "strings"
     ],
     "topic": "Stack-and-Queue"
+  },
+  "1399A": {
+    "name": "Remove Smallest",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "sortings"
+    ],
+    "topic": "Sorting"
+  },
+  "1409A": {
+    "name": "Yet Another Two Integers Problem",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "math"
+    ],
+    "topic": "Math-and-Number-Theory"
   },
   "141A": {
     "name": "Amusing Joke",
@@ -187,6 +289,15 @@
     ],
     "topic": "Brute-Force"
   },
+  "1512A": {
+    "name": "Spy Detected!",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
   "151A": {
     "name": "Soft Drinking",
     "rating": 800,
@@ -195,6 +306,24 @@
       "math"
     ],
     "topic": "Math-and-Number-Theory"
+  },
+  "1520B": {
+    "name": "Ordinary Numbers",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "math",
+      "number theory"
+    ],
+    "topic": "Brute-Force"
+  },
+  "155A": {
+    "name": "I_love_\\%username\\%",
+    "rating": 800,
+    "tags": [
+      "brute force"
+    ],
+    "topic": "Arrays"
   },
   "158A": {
     "name": "Next Round",
@@ -215,6 +344,17 @@
     ],
     "topic": "Greedy"
   },
+  "1598A": {
+    "name": "Computer Game",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "dfs and similar",
+      "dp",
+      "implementation"
+    ],
+    "topic": "Graphs"
+  },
   "160A": {
     "name": "Twins",
     "rating": 900,
@@ -232,6 +372,42 @@
       "sortings"
     ],
     "topic": "Sorting"
+  },
+  "1676A": {
+    "name": "Lucky?",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
+  },
+  "1692B": {
+    "name": "All Distinct",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "sortings"
+    ],
+    "topic": "Sets"
+  },
+  "1703A": {
+    "name": "YES or YES?",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation",
+      "strings"
+    ],
+    "topic": "Strings"
+  },
+  "1703B": {
+    "name": "ICPC Balloons",
+    "rating": 800,
+    "tags": [
+      "data structures",
+      "implementation"
+    ],
+    "topic": "Sets"
   },
   "1742A": {
     "name": "Sum",
@@ -268,6 +444,17 @@
       "strings"
     ],
     "topic": "Strings"
+  },
+  "1829E": {
+    "name": "The Lakes",
+    "rating": 1100,
+    "tags": [
+      "dfs and similar",
+      "dsu",
+      "graphs",
+      "implementation"
+    ],
+    "topic": "Graphs"
   },
   "1840C": {
     "name": "Ski Resort",
@@ -315,6 +502,15 @@
       "dp"
     ],
     "topic": "Dynamic-Programming"
+  },
+  "1904A": {
+    "name": "Forked!",
+    "rating": 900,
+    "tags": [
+      "brute force",
+      "implementation"
+    ],
+    "topic": "Sets"
   },
   "1907A": {
     "name": "Rook",
@@ -394,7 +590,7 @@
   },
   "2295A": {
     "name": "Keys and Lockers",
-    "rating": null,
+    "rating": 800,
     "tags": [
       "implementation",
       "math"
@@ -403,7 +599,7 @@
   },
   "2295B": {
     "name": "Banana Boxes",
-    "rating": null,
+    "rating": 800,
     "tags": [
       "implementation",
       "math",
@@ -413,7 +609,7 @@
   },
   "2295C": {
     "name": "Tedious Problem",
-    "rating": null,
+    "rating": 900,
     "tags": [
       "dp",
       "greedy"
@@ -422,7 +618,7 @@
   },
   "2295D": {
     "name": "Big Jumps",
-    "rating": null,
+    "rating": 1100,
     "tags": [
       "bitmasks",
       "constructive algorithms"
@@ -431,7 +627,7 @@
   },
   "2295E": {
     "name": "Division Path",
-    "rating": null,
+    "rating": 1300,
     "tags": [
       "dp",
       "graphs"
@@ -440,13 +636,41 @@
   },
   "2296A": {
     "name": "Arcade Lights",
-    "rating": null,
+    "rating": 1800,
     "tags": [
       "bitmasks",
       "greedy",
       "two pointers"
     ],
     "topic": "Bit-Manipulation"
+  },
+  "2304A": {
+    "name": "Tired Knights",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation"
+    ],
+    "topic": "Arrays"
+  },
+  "2304B": {
+    "name": "The Last Piece",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "math",
+      "strings"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "2304C": {
+    "name": "Minimum Difference",
+    "rating": 900,
+    "tags": [
+      "constructive algorithms",
+      "math"
+    ],
+    "topic": "Constructive-Algorithms"
   },
   "230B": {
     "name": "T-primes",
@@ -573,6 +797,16 @@
     ],
     "topic": "Math-and-Number-Theory"
   },
+  "327A": {
+    "name": "Flipping Game",
+    "rating": 1200,
+    "tags": [
+      "brute force",
+      "dp",
+      "implementation"
+    ],
+    "topic": "Dynamic-Programming"
+  },
   "339A": {
     "name": "Helpful Maths",
     "rating": 800,
@@ -621,6 +855,16 @@
     ],
     "topic": "Sliding-Window"
   },
+  "381A": {
+    "name": "Sereja and Dima",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "two pointers"
+    ],
+    "topic": "Two-Pointers"
+  },
   "405A": {
     "name": "Gravity Flip",
     "rating": 900,
@@ -639,6 +883,14 @@
       "strings"
     ],
     "topic": "Strings"
+  },
+  "427A": {
+    "name": "Police Recruits",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ],
+    "topic": "Implementation"
   },
   "432A": {
     "name": "Choosing Teams",
@@ -746,6 +998,16 @@
     ],
     "topic": "Hashing-and-Maps"
   },
+  "500A": {
+    "name": "New Year Transportation",
+    "rating": 1000,
+    "tags": [
+      "dfs and similar",
+      "graphs",
+      "implementation"
+    ],
+    "topic": "Graphs"
+  },
   "50A": {
     "name": "Domino piling",
     "rating": 800,
@@ -771,6 +1033,19 @@
       "strings"
     ],
     "topic": "Sets"
+  },
+  "520B": {
+    "name": "Two Buttons",
+    "rating": 1400,
+    "tags": [
+      "dfs and similar",
+      "graphs",
+      "greedy",
+      "implementation",
+      "math",
+      "shortest paths"
+    ],
+    "topic": "Graphs"
   },
   "546A": {
     "name": "Soldier and Bananas",
@@ -907,6 +1182,27 @@
       "strings"
     ],
     "topic": "Strings"
+  },
+  "723A": {
+    "name": "The New Year: Meeting Friends",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math",
+      "sortings"
+    ],
+    "topic": "Math-and-Number-Theory"
+  },
+  "732A": {
+    "name": "Buy a Shovel",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "constructive algorithms",
+      "implementation",
+      "math"
+    ],
+    "topic": "Brute-Force"
   },
   "734A": {
     "name": "Anton and Danik",
