@@ -22,11 +22,11 @@ Select a diagram to open its C++ folder. Each animation traces a small example.
 ## Statistics
 
 <p align="center">
-<a href="#problem-catalog"><img src="assets/readme/stat-problems.svg" alt="Unique problems: 141"></a>
-<a href="#problem-catalog"><img src="assets/readme/stat-files.svg" alt="Solution files: 142"></a>
+<a href="#problem-catalog"><img src="assets/readme/stat-problems.svg" alt="Unique problems: 144"></a>
+<a href="#problem-catalog"><img src="assets/readme/stat-files.svg" alt="Solution files: 145"></a>
 <a href="#topic-explorer"><img src="assets/readme/stat-topics.svg" alt="DSA topics: 19"></a>
 <a href="#difficulty"><img src="assets/readme/stat-peak.svg" alt="Peak problem rating: 1900"></a>
-<a href="#topic-graphs"><img src="assets/readme/stat-graphs.svg" alt="Graphs: 5"></a>
+<a href="#topic-graphs"><img src="assets/readme/stat-graphs.svg" alt="Graphs: 8"></a>
 <a href="#topic-dynamic-programming"><img src="assets/readme/stat-dp.svg" alt="Dynamic programming: 5"></a>
 </p>
 
@@ -35,56 +35,56 @@ Each problem ID counts once. The highest rating refers to a stored problem. Judg
 ### Difficulty
 
 <p align="center">
-<img src="assets/readme/difficulty.svg" alt="800: 86 · 900: 17 · 1000: 12 · 1100: 8 · 1200: 4 · 1300: 5">
-<img src="assets/readme/difficulty-2.svg" alt="1400: 5 · 1500: 1 · 1600: 1 · 1800: 1 · 1900: 1">
+<img src="assets/readme/difficulty.svg" alt="800: 86 · 900: 17 · 1000: 12 · 1100: 8 · 1200: 4 · 1300: 6">
+<img src="assets/readme/difficulty-2.svg" alt="1400: 6 · 1500: 2 · 1600: 1 · 1800: 1 · 1900: 1">
 </p>
 
 <details><summary>View rating counts as text</summary>
 
-800: 86 · 900: 17 · 1000: 12 · 1100: 8 · 1200: 4 · 1300: 5 · 1400: 5 · 1500: 1 · 1600: 1 · 1800: 1 · 1900: 1
+800: 86 · 900: 17 · 1000: 12 · 1100: 8 · 1200: 4 · 1300: 6 · 1400: 6 · 1500: 2 · 1600: 1 · 1800: 1 · 1900: 1
 
 </details>
 
 ### Topic distribution
 
 <p align="center">
-<img src="assets/readme/distribution-1.svg" alt="Math-and-Number-Theory: 26, Strings: 19, Implementation: 17, Arrays: 13, Brute-Force: 8, Sets: 8, Sorting: 8, Stack-and-Queue: 7, Greedy: 6, Hashing-and-Maps: 6">
-<img src="assets/readme/distribution-2.svg" alt="Dynamic-Programming: 5, Graphs: 5, Bit-Manipulation: 3, Constructive-Algorithms: 3, Sliding-Window: 2, Two-Pointers: 2, Binary-Search: 1, Prefix-Sum: 1, Trees: 1">
+<img src="assets/readme/distribution-1.svg" alt="Math-and-Number-Theory: 26, Strings: 19, Implementation: 17, Arrays: 13, Brute-Force: 8, Graphs: 8, Sets: 8, Sorting: 8, Stack-and-Queue: 7, Greedy: 6">
+<img src="assets/readme/distribution-2.svg" alt="Hashing-and-Maps: 6, Dynamic-Programming: 5, Bit-Manipulation: 3, Constructive-Algorithms: 3, Sliding-Window: 2, Two-Pointers: 2, Binary-Search: 1, Prefix-Sum: 1, Trees: 1">
 </p>
 
 ## Topic explorer
 
 Larger nodes represent more source files. Select a card below to open the topic catalog. Card percentages count unique IDs.
 
-<img src="assets/readme/constellation.svg" alt="Arrays: 13 files, Binary-Search: 1 files, Bit-Manipulation: 3 files, Brute-Force: 8 files, Constructive-Algorithms: 3 files, Dynamic-Programming: 5 files, Graphs: 5 files, Greedy: 6 files, Hashing-and-Maps: 6 files, Implementation: 17 files, Math-and-Number-Theory: 27 files, Prefix-Sum: 1 files, Sets: 8 files, Sliding-Window: 2 files, Sorting: 8 files, Stack-and-Queue: 7 files, Strings: 19 files, Trees: 1 files, Two-Pointers: 2 files" width="100%">
+<img src="assets/readme/constellation.svg" alt="Arrays: 13 files, Binary-Search: 1 files, Bit-Manipulation: 3 files, Brute-Force: 8 files, Constructive-Algorithms: 3 files, Dynamic-Programming: 5 files, Graphs: 8 files, Greedy: 6 files, Hashing-and-Maps: 6 files, Implementation: 17 files, Math-and-Number-Theory: 27 files, Prefix-Sum: 1 files, Sets: 8 files, Sliding-Window: 2 files, Sorting: 8 files, Stack-and-Queue: 7 files, Strings: 19 files, Trees: 1 files, Two-Pointers: 2 files" width="100%">
 
 <p align="center">
-<a href="#topic-arrays"><img src="assets/readme/topic-arrays.svg" alt="Arrays: 13 of 141"></a>
-<a href="#topic-binary-search"><img src="assets/readme/topic-binary-search.svg" alt="Binary Search: 1 of 141"></a>
-<a href="#topic-bit-manipulation"><img src="assets/readme/topic-bit-manipulation.svg" alt="Bit Manipulation: 3 of 141"></a>
-<a href="#topic-brute-force"><img src="assets/readme/topic-brute-force.svg" alt="Brute Force: 8 of 141"></a>
-<a href="#topic-constructive-algorithms"><img src="assets/readme/topic-constructive-algorithms.svg" alt="Constructive Algorithms: 3 of 141"></a>
-<a href="#topic-dynamic-programming"><img src="assets/readme/topic-dynamic-programming.svg" alt="Dynamic Programming: 5 of 141"></a>
-<a href="#topic-graphs"><img src="assets/readme/topic-graphs.svg" alt="Graphs: 5 of 141"></a>
-<a href="#topic-greedy"><img src="assets/readme/topic-greedy.svg" alt="Greedy: 6 of 141"></a>
-<a href="#topic-hashing-and-maps"><img src="assets/readme/topic-hashing-and-maps.svg" alt="Hashing and Maps: 6 of 141"></a>
-<a href="#topic-implementation"><img src="assets/readme/topic-implementation.svg" alt="Implementation: 17 of 141"></a>
-<a href="#topic-math-and-number-theory"><img src="assets/readme/topic-math-and-number-theory.svg" alt="Math and Number Theory: 26 of 141"></a>
-<a href="#topic-prefix-sum"><img src="assets/readme/topic-prefix-sum.svg" alt="Prefix Sum: 1 of 141"></a>
-<a href="#topic-sets"><img src="assets/readme/topic-sets.svg" alt="Sets: 8 of 141"></a>
-<a href="#topic-sliding-window"><img src="assets/readme/topic-sliding-window.svg" alt="Sliding Window: 2 of 141"></a>
-<a href="#topic-sorting"><img src="assets/readme/topic-sorting.svg" alt="Sorting: 8 of 141"></a>
-<a href="#topic-stack-and-queue"><img src="assets/readme/topic-stack-and-queue.svg" alt="Stack and Queue: 7 of 141"></a>
-<a href="#topic-strings"><img src="assets/readme/topic-strings.svg" alt="Strings: 19 of 141"></a>
-<a href="#topic-trees"><img src="assets/readme/topic-trees.svg" alt="Trees: 1 of 141"></a>
-<a href="#topic-two-pointers"><img src="assets/readme/topic-two-pointers.svg" alt="Two Pointers: 2 of 141"></a>
+<a href="#topic-arrays"><img src="assets/readme/topic-arrays.svg" alt="Arrays: 13 of 144"></a>
+<a href="#topic-binary-search"><img src="assets/readme/topic-binary-search.svg" alt="Binary Search: 1 of 144"></a>
+<a href="#topic-bit-manipulation"><img src="assets/readme/topic-bit-manipulation.svg" alt="Bit Manipulation: 3 of 144"></a>
+<a href="#topic-brute-force"><img src="assets/readme/topic-brute-force.svg" alt="Brute Force: 8 of 144"></a>
+<a href="#topic-constructive-algorithms"><img src="assets/readme/topic-constructive-algorithms.svg" alt="Constructive Algorithms: 3 of 144"></a>
+<a href="#topic-dynamic-programming"><img src="assets/readme/topic-dynamic-programming.svg" alt="Dynamic Programming: 5 of 144"></a>
+<a href="#topic-graphs"><img src="assets/readme/topic-graphs.svg" alt="Graphs: 8 of 144"></a>
+<a href="#topic-greedy"><img src="assets/readme/topic-greedy.svg" alt="Greedy: 6 of 144"></a>
+<a href="#topic-hashing-and-maps"><img src="assets/readme/topic-hashing-and-maps.svg" alt="Hashing and Maps: 6 of 144"></a>
+<a href="#topic-implementation"><img src="assets/readme/topic-implementation.svg" alt="Implementation: 17 of 144"></a>
+<a href="#topic-math-and-number-theory"><img src="assets/readme/topic-math-and-number-theory.svg" alt="Math and Number Theory: 26 of 144"></a>
+<a href="#topic-prefix-sum"><img src="assets/readme/topic-prefix-sum.svg" alt="Prefix Sum: 1 of 144"></a>
+<a href="#topic-sets"><img src="assets/readme/topic-sets.svg" alt="Sets: 8 of 144"></a>
+<a href="#topic-sliding-window"><img src="assets/readme/topic-sliding-window.svg" alt="Sliding Window: 2 of 144"></a>
+<a href="#topic-sorting"><img src="assets/readme/topic-sorting.svg" alt="Sorting: 8 of 144"></a>
+<a href="#topic-stack-and-queue"><img src="assets/readme/topic-stack-and-queue.svg" alt="Stack and Queue: 7 of 144"></a>
+<a href="#topic-strings"><img src="assets/readme/topic-strings.svg" alt="Strings: 19 of 144"></a>
+<a href="#topic-trees"><img src="assets/readme/topic-trees.svg" alt="Trees: 1 of 144"></a>
+<a href="#topic-two-pointers"><img src="assets/readme/topic-two-pointers.svg" alt="Two Pointers: 2 of 144"></a>
 </p>
 
 ## Timeline
 
 The line counts current problem IDs by their earliest author date in local C++ history. Renames and additional versions count once.
 
-<img src="assets/readme/timeline.svg" alt="5 IDs on 2026-11-19 to 141 on 2026-12-30" width="100%">
+<img src="assets/readme/timeline.svg" alt="5 IDs on 2026-11-19 to 144 on 2026-12-31" width="100%">
 
 ## Featured problems
 
@@ -201,12 +201,15 @@ Expand a topic to browse its solutions. IDs open Codeforces. Ratings and tags co
 
 <a name="topic-graphs"></a>
 
-<details><summary><strong>Graphs</strong> · 5 problems</summary>
+<details><summary><strong>Graphs</strong> · 8 problems</summary>
 
 | ID | Problem | Rating | Codeforces tags | Source |
 | --- | --- | ---: | --- | --- |
+| [329B](https://codeforces.com/problemset/problem/329/B) | Biridian Forest | <img src="assets/readme/rating-39d7da.svg" alt=""> 1500 | dfs and similar, shortest paths | [C++](Graphs/329B-Biridian-Forest.cpp) |
+| [445B](https://codeforces.com/problemset/problem/445/B) | DZY Loves Chemistry | <img src="assets/readme/rating-39d7da.svg" alt=""> 1400 | dfs and similar, dsu, greedy | [C++](Graphs/445B-DZY-Loves-Chemistry.cpp) |
 | [500A](https://codeforces.com/problemset/problem/500/A) | New Year Transportation | <img src="assets/readme/rating-b2bfd4.svg" alt=""> 1000 | dfs and similar, graphs, implementation | [C++](Graphs/500A-New-Year-Transportation.cpp) |
 | [520B](https://codeforces.com/problemset/problem/520/B) | Two Buttons | <img src="assets/readme/rating-39d7da.svg" alt=""> 1400 | dfs and similar, graphs, greedy, implementation, math, shortest paths | [C++](Graphs/520B-Two-Buttons.cpp) |
+| [755C](https://codeforces.com/problemset/problem/755/C) | PolandBall and Forest | <img src="assets/readme/rating-48e8b1.svg" alt=""> 1300 | dfs and similar, dsu, graphs, interactive, trees | [C++](Graphs/755C-PolandBall-And-Forest.cpp) |
 | [1033A](https://codeforces.com/problemset/problem/1033/A) | King Escape | <img src="assets/readme/rating-b2bfd4.svg" alt=""> 1000 | dfs and similar, graphs, implementation | [C++](Graphs/1033A-King-Escape.cpp) |
 | [1598A](https://codeforces.com/problemset/problem/1598/A) | Computer Game | <img src="assets/readme/rating-b2bfd4.svg" alt=""> 800 | brute force, dfs and similar, dp, implementation | [C++](Graphs/1598A-Computer-Game.cpp) |
 | [1829E](https://codeforces.com/problemset/problem/1829/E) | The Lakes | <img src="assets/readme/rating-b2bfd4.svg" alt=""> 1100 | dfs and similar, dsu, graphs, implementation | [C++](Graphs/1829E-The-Lakes.cpp) |

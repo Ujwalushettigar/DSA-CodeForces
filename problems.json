@@ -807,6 +807,15 @@
     ],
     "topic": "Dynamic-Programming"
   },
+  "329B": {
+    "name": "Biridian Forest",
+    "rating": 1500,
+    "tags": [
+      "dfs and similar",
+      "shortest paths"
+    ],
+    "topic": "Graphs"
+  },
   "339A": {
     "name": "Helpful Maths",
     "rating": 800,
@@ -910,6 +919,16 @@
       "implementation"
     ],
     "topic": "Sets"
+  },
+  "445B": {
+    "name": "DZY Loves Chemistry",
+    "rating": 1400,
+    "tags": [
+      "dfs and similar",
+      "dsu",
+      "greedy"
+    ],
+    "topic": "Graphs"
   },
   "451A": {
     "name": "Game With Sticks",
@@ -1223,6 +1242,18 @@
       "math"
     ],
     "topic": "Implementation"
+  },
+  "755C": {
+    "name": "PolandBall and Forest",
+    "rating": 1300,
+    "tags": [
+      "dfs and similar",
+      "dsu",
+      "graphs",
+      "interactive",
+      "trees"
+    ],
+    "topic": "Graphs"
   },
   "785A": {
     "name": "Anton and Polyhedrons",
